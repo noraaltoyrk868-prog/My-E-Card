@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Business Card</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+    }
+
+    .card {
+      display: flex; /* 横向排列 */
+      background: white;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      line-height: 1.8;
+      width: 700px; /* 横向卡片宽度加大 */
+    }
+
+    .card .text {
+      flex: 1; /* 占剩余宽度 */
+      padding-right: 20px;
+    }
+
+    .card .text h1, .card .text h2 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #0a2540;
+    }
+
+    .card .text .highlight {
+      font-weight: bold;
+      color: blue;
+    }
+
+    .card .image {
+      align-self: flex-start; /* 右上角对齐 */
+    }
+
+    .card .image img {
+      width: 150px;
+      height: auto;
+      border-radius: 50%; /* 可选圆形头像 */
+    }
+	.highlight{
+	  text-align:center;
+	}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- 左边文字部分 -->
+    <div class="text">
+      <h2 style="text-align:center;font-size:60px;">E-Card</h2>
+      <h1 style="text-align:center;">Li Hangyu</h1>
+      <p class="highlight">Chief Executive Officer</p>
+      <p>📱 Mobile phone: +86 188 8888 8888</p>
+      <p>☎ Tel: +86 0793 8888 8888</p>
+      <p>📧 E-mail: 0000000@gmail.com</p>
+      <p>📲 WeChat: lhy666666</p>
+      <p>🔍 Address: No. 339 Beijing East Road,Qingshanhu District,Nanchang,</p>
+	  <p style="padding-left:95px;">Jiangxi, China</p>
+    </div>
+
+    <!-- 右边图片部分 -->
+    <div class="image">
+      <img src="photo/card.png" alt="我的头像">
+    </div>
+  </div>
+</body>
+</html>
